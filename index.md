@@ -27,7 +27,6 @@ Daily reminders are scheduled on your phone. No notification service or server i
 ## Permissions
 
 - **Notifications:** only if you turn on reminders.
-- **Phone:** the "Call emergency services" button opens your phone's dialer; the app never places a call on its own.
 
 ## Deleting your data
 
