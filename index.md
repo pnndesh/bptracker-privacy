@@ -1,8 +1,8 @@
-# BP Tracker privacy policy
+# BP Journal privacy policy
 
 Effective date: December 21, 2026
 
-BP Tracker is a blood pressure log that runs entirely on your phone. This policy explains what happens to your information.
+BP Journal is a blood pressure log that runs entirely on your phone. This policy explains what happens to your information.
 
 ## What the app stores
 
@@ -35,11 +35,11 @@ Delete a reading from the Log, or delete everything by uninstalling the app. Uni
 
 ## Children
 
-BP Tracker is intended for adults and is not directed at children under 13.
+BP Journal is intended for adults and is not directed at children under 13.
 
 ## Medical disclaimer
 
-BP Tracker is for information only. It does not diagnose or treat any condition. Talk to your doctor before changing treatment.
+BP Journal is for information only. It does not diagnose or treat any condition. Talk to your doctor before changing treatment.
 
 ## Changes
 
